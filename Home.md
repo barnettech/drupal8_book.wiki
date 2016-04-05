@@ -1,0 +1,1 @@
+Welcome to the drupal8_book wiki!  Not after switching branches with the hello world test code, you will likely need to clear your drupal cache.  It can be done through drush or at this url:  http://drupal8:8888/admin/config/development/performance
